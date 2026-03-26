@@ -1,0 +1,35 @@
+{
+  "user": [
+    {
+      "id": "baed",
+      "username": "Drashti",
+      "email": "drashtibilimoria@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "1def",
+      "username": "Isha",
+      "email": "isha@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "65db",
+      "username": "Riya",
+      "email": "riya@gmail.com",
+      "password": "1357"
+    },
+    {
+      "id": "8b92",
+      "username": "Jiya",
+      "email": "jiya@gmail.com",
+      "password": "2468"
+    },
+    {
+      "id": "b5bf",
+      "username": "Krinal",
+      "email": "krinal@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
